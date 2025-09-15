@@ -1,0 +1,46 @@
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+  gap: 25px; /* Espacement entre les boutons */
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.styled-button {
+  padding: 10px 15px; /* Réduction de la taille du bouton */
+  font-size: 14px; /* Taille élégante pour le texte */
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white; /* Couleur du texte */
+  border: none;
+  border-radius: 12px; /* Coins arrondis */
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Ombre portée */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.styled-button:hover {
+  transform: translateY(-4px); /* Léger effet de survol */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Ombre plus intense */
+}
+
+.message {
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 20px;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

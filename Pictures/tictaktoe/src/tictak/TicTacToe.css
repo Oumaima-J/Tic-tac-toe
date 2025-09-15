@@ -1,0 +1,193 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s ease-in-out;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(45deg, #764ba2, #667eea);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    color: #2c3e50;
+}
+
+.tic-tac-toe {
+    text-align: center;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1); /* Ombre douce et étendue */
+    width: 900px;
+    margin: auto;
+    border: 3px solid #8e44ad;
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: #8e44ad; /* Couleur plus profonde */
+    margin-bottom: 30px;
+    margin-left: 30px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase; /* Pour un effet plus dynamique */
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2); /* Ombre subtile */
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px; /* Plus d'espace entre les cases */
+    margin-bottom: 30px;
+    margin-left: 60px;
+}
+
+.square {
+    width: 150px;
+    height: 150px;
+    background-color: #f9f9f9; /* Couleur douce */
+    font-size: 4rem;
+    font-weight: bold;
+    color: #34495e;
+    border: 2px solid #bdc3c7;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.square.filled {
+    pointer-events: none;
+    background-color: #ecf0f1;
+}
+
+.square:hover {
+    transform: scale(1.1);
+    background-color: #e0e0e0; /* Couleur de fond au survol plus douce */
+    box-shadow: 0 0 15px rgba(41, 128, 185, 0.3); /* Ombre subtile mais élégante */
+}
+
+/* Winner Message */
+.winner-message {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #27ae60; /* Couleur de texte élégante pour un message positif */
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.winner-message p {
+    margin-bottom: 20px;
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: #16a085;
+}
+
+.reset-button {
+    background-color: #8e44ad;
+    color: white;
+    font-size: 1.6rem;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.reset-button:hover {
+    background-color: #9b59b6;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    .board {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .square {
+        width: 90px;
+        height: 90px;
+        font-size: 3rem;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    .reset-button {
+        font-size: 1.4rem;
+        padding: 12px 25px;
+    }
+}
+
+/* Game Options */
+.game-options button {
+    background: linear-gradient(45deg, #764ba2, #667eea);
+    color: white;
+    padding: 12px 24px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px; /* Slightly more rounded corners for elegance */
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase; /* To make the text more prominent */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adding a subtle shadow for depth */
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease; /* More transitions for smooth effects */
+}
+
+.game-options button:hover {
+    background: #2d3b8d; /* A richer color on hover */
+    transform: scale(1.05); /* Slightly enlarges the button on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Enhanced shadow on hover */
+}
+
+/* Optional: Active state for buttons */
+.game-options button:active {
+    background: #1f2a6e; /* A darker shade when clicked */
+    transform: scale(1.02); /* Slightly reduce the scale to simulate pressing */
+}
+
+.game-over {
+    opacity: 0.7;
+}
+
+/* Style des boutons de réinitialisation */
+.reset-button {
+    background: linear-gradient(45deg, #764ba2, #667eea);
+    color: white;
+    padding: 14px 28px; /* Slightly larger padding for a more comfortable button */
+    border: none;
+    border-radius: 12px; /* Rounded corners for a softer look */
+    cursor: pointer;
+    font-size: 18px; /* Increased font size for better readability */
+    font-weight: bold; /* Make the text stand out */
+    text-transform: uppercase; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.reset-button:hover {
+    background-color: #2ecc71;
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); 
+}
+
+.reset-button:active {
+    background-color: #1e8449; 
+    transform: scale(1.02); 
+}
+
+
+.reset-button:hover {
+    background-color: #2ecc71;
+}

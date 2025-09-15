@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    height: 100vh; /* Prendre toute la hauteur de la page */
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Centrer verticalement */
+    background-color: #f4f4f4; /* Couleur de fond légère */
+  }
+  
+  .button-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+    gap: 20px;
+    width: 50%; /* Largeur de la grille */
+    justify-items: center; /* Centrer horizontalement chaque bouton */
+    align-items: center; /* Centrer verticalement chaque bouton */
+  }
+  
+  button {
+    padding: 20px 30px; /* Augmenter la taille des boutons */
+    font-size: 18px; /* Augmenter la taille du texte */
+    background-color: pink ;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, transform 0.2s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre légère */
+  }
+  
+  button:hover {
+    background-color: black;
+    transform: scale(1.1); /* Agrandir le bouton au survol */
+  }
+  
+  .message {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 20px;
+  }
+  
